@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سعد مصطفى | Saad Mostafa - Portfolio</title>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">
+      <i class="fa-solid fa-compass-drafting" style="margin-right: 8px; color: var(--accent-color);"></i>
+      <span data-i18n="nav_brand">سعد مصطفى</span>
+    </a>
+    
+    <ul class="nav-menu">
+      <li><a href="#home" class="nav-link active" data-i18n="nav_home">الرئيسية</a></li>
+      <li><a href="#about" class="nav-link" data-i18n="nav_about">من أنا</a></li>
+      <li><a href="#skills" class="nav-link" data-i18n="nav_skills">المهارات</a></li>
+      <li><a href="#projects" class="nav-link" data-i18n="nav_projects">المشاريع</a></li>
+      <li><a href="#contact" class="nav-link" data-i18n="nav_contact">اتصل بي</a></li>
+    </ul>
+    
+    <div class="nav-controls">
+      <button class="control-btn lang-btn" id="lang-toggle" aria-label="Toggle Language">EN</button>
+      <button class="control-btn" id="theme-toggle" aria-label="Toggle Theme">
+        <i class="fas fa-sun"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="bg-grid"></div>
+    <div class="container hero-wrapper">
+      
+      <!-- Hero Heading Block -->
+      <div class="hero-heading-block reveal">
+        <span class="hero-subtitle" data-i18n="hero_subtitle">ثنائية المكان والسرد</span>
+        <h1 class="hero-name serif-text" data-i18n="hero_name">سعد مصطفى سعد</h1>
+        <h2 class="hero-title" data-i18n="hero_title">حينما تلتقي الدقة مع <span class="serif-text" style="color:var(--accent-color); font-style:italic;">الخيال</span></h2>
+      </div>
+      
+      <!-- Split Frame Profile Picture Area -->
+      <div class="hero-image-area reveal">
+        <div class="profile-frame-container">
+          
+          <!-- Technical Grid Border Overlay (Top Left Half) -->
+          <div class="frame-grid-overlay"></div>
+          
+          <!-- Profile Pic Frame -->
+          <div class="profile-pic-wrapper">
+            <img src="مشاريع/1782345439680.jpg" alt="Saad Mostafa Saad Photo">
+          </div>
+          
+          <!-- Fluid Calligraphy Ink SVG Overlay (Bottom Right Half) -->
+          <svg class="frame-ink-overlay" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 120,10 C 145,25 185,5 190,40 C 195,75 165,115 180,150 C 195,185 145,195 110,185 C 75,175 45,195 25,170 C 5,145 15,115 10,80 C 5,45 35,25 65,30 C 95,35 95,-5 120,10 Z" />
+          </svg>
+          
+        </div>
+      </div>
+      
+      <!-- Hero Details Block -->
+      <div class="hero-details-block reveal">
+        <!-- Typewriter Title Area -->
+        <div class="typewriter-container">
+          <span class="typewriter-text" id="typewriter">مساح | أخصائي نظم معلومات جغرافية | روائي</span>
+        </div>
+        
+        <p class="hero-desc" data-i18n="hero_desc">أرسم معالم العالم المادي بإحداثيات مساحية دقيقة نهاراً، وأبحر في أعماق النفس البشرية بكلمات روائية ليلاً. جسرٌ يربط بين علم النظم الجغرافية وفن الكتابة.</p>
+        
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_work">
+            <i class="fa-solid fa-map-location-dot"></i> استكشف أعمالي
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="whatsapp-btn" target="_blank" data-i18n="hero_btn_contact">
+            <i class="fa-brands fa-whatsapp"></i> تواصل معي
+          </a>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        
+        <div class="about-text reveal">
+          <h2 data-i18n="about_heading">الثنائية</h2>
+          <p class="lead" data-i18n="about_lead">جسر ممتد بين شبكات الإحداثيات الهندسية وانسياب الكلمات.</p>
+          <p data-i18n="about_p1">أعمل نهاراً كأخصائي مساحة ونظم معلومات جغرافية (GIS). أتعامل مع الأرقام، الإحداثيات، زوايا الارتفاع، وتحويلات مساقط الخرائط. عملي يتطلب دقة مطلقة؛ حيث لكل ملليمتر وزاوية أهمية بالغة في رسم الخرائط وتحليل البيانات الجغرافية.</p>
+          <p data-i18n="about_p2">ولكن عندما يحل المساء، يتحول إطار الإحداثيات الجامد إلى حبر دافئ. بصفتي روائياً، أجد نفسي أصنع عوالم من الخيال، وأنسج حبكات سردية تستكشف الأبعاد الإنسانية. في الظاهر هما مجالان متناقضان، لكنهما في الحقيقة وجهان لعملة واحدة: محاولة فهم العالم ورسم مساراته.</p>
+          
+          <div class="about-quote">
+            <div class="about-quote-content serif-text" data-i18n="about_quote">الخرائط تخبرنا أين نحن، لكن الروايات تخبرنا من نحن.</div>
+            <div class="about-quote-author" data-i18n="about_quote_author">م/ سعد مصطفى سعد</div>
+          </div>
+        </div>
+        
+        <!-- Interactive Technical Duality Diagram -->
+        <div class="duality-diagram reveal">
+          <div class="duality-circle">
+            <div class="circle-half circle-left"></div>
+            <div class="circle-half circle-right"></div>
+            
+            <div class="diagram-icon icon-gis">
+              <i class="fa-solid fa-satellite-dish" style="color: var(--accent-color);"></i>
+            </div>
+            <div class="diagram-icon icon-novel">
+              <i class="fa-solid fa-feather-pointed" style="color: var(--text-secondary);"></i>
+            </div>
+            
+            <div class="center-badge" data-i18n="about_duality_center">ثنائية الذات</div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <div class="skills-tab-container">
+        
+        <div style="text-align: center;" class="reveal">
+          <h2 data-i18n="skills_heading">المهارات والخبرات</h2>
+        </div>
+        
+        <!-- Tabs Nav -->
+        <div class="skills-tabs reveal">
+          <button class="tab-btn active" data-tab="technical" data-i18n="tab_technical">الجانب الهندسي (المساحة و GIS)</button>
+          <button class="tab-btn" data-tab="creative" data-i18n="tab_creative">الجانب الإبداعي والأدبي</button>
+        </div>
+        
+        <!-- Tab Panels -->
+        <div class="skills-content reveal">
+          
+          <!-- Panel A: Technical -->
+          <div class="skills-panel active" id="technical-panel">
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div class="skill-name" data-i18n="skill_arcgis">برنامج ArcGIS Pro والتحليل الجغرافي</div>
+              <div class="skill-desc" data-i18n="skill_arcgis_desc">تصميم الخرائط، إعداد نماذج التحليل المكاني، وحساب النطاقات الخدمية للتخطيط العمراني والبيئي.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-compass"></i></div>
+              <div class="skill-name" data-i18n="skill_survey">المساحة الهندسية وأجهزة الرفع</div>
+              <div class="skill-desc" data-i18n="skill_survey_desc">جمع البيانات الحقلية بدقة عالية باستخدام محطة الرصد المتكاملة (Total Station) والميزان المائي وأجهزة الـ GPS.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+              <div class="skill-name" data-i18n="skill_projections">مساقط الخرائط وأنظمة الإحداثيات</div>
+              <div class="skill-desc" data-i18n="skill_projections_desc">معرفة متقدمة بأنظمة الإحداثيات المرجعية (CRS)، وعمليات التحويل بين المساقط، وتصحيح التشوهات الجغرافية.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+              <div class="skill-name" data-i18n="skill_databases">قواعد البيانات الجغرافية Spatial DB</div>
+              <div class="skill-desc" data-i18n="skill_databases_desc">بناء قواعد البيانات الجغرافية، إدارة الجداول الوصفية، والاستعلام عن البيانات لدراسة النطاقات الجغرافية والديموغرافية.</div>
+            </div>
+            
+          </div>
+          
+          <!-- Panel B: Creative -->
+          <div class="skills-panel" id="creative-panel">
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div class="skill-name" data-i18n="skill_fiction">الكتابة الروائية والإبداعية</div>
+              <div class="skill-desc" data-i18n="skill_fiction_desc">صياغة الروايات الطويلة والقصص القصيرة، وتطوير البناء السردي والأسلوب الأدبي بلغة بصرية معبرة.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-pen-nib"></i></div>
+              <div class="skill-name" data-i18n="skill_storytelling">بناء الحبكة والسيناريو الروائي</div>
+              <div class="skill-desc" data-i18n="skill_storytelling_desc">هندسة الخطوط الدرامية، التحكم في نسق السرد، وبناء التشويق والذروة الفنية في القصة.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-user-gear"></i></div>
+              <div class="skill-name" data-i18n="skill_char">رسم وتطوير الشخصيات</div>
+              <div class="skill-desc" data-i18n="skill_char_desc">خلق شخصيات روائية واقعية نفسياً، وتطوير أبعادها الجسدية والاجتماعية والدرامية وتتبع تطورها.</div>
+            </div>
+            
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fa-solid fa-scroll"></i></div>
+              <div class="skill-name" data-i18n="skill_research">البحث التاريخي والأدبي</div>
+              <div class="skill-desc" data-i18n="skill_research_desc">إجراء الدراسات والبحوث الميدانية والتاريخية الدقيقة لضمان مصداقية الأماكن والأزمنة داخل العمل الأدبي.</div>
+            </div>
+            
+          </div>
+          
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div style="text-align: center;" class="reveal">
+        <h2 data-i18n="projects_heading">أعمال مميزة</h2>
+      </div>
+      
+      <div class="projects-grid reveal">
+        
+        <!-- Project Card 1: Hospitals Service Range Analysis -->
+        <div class="project-card-wrapper">
+          <div class="project-card-3d">
+            <!-- Card Front Face -->
+            <div class="card-face card-front">
+              <div class="project-img-wrapper">
+                <img src="مشاريع/1782344486285.jpg" alt="Hospital Service Range Analysis">
+                <span class="project-badge" data-i18n="proj_hospitals_badge">تحليل مكاني</span>
+              </div>
+              <div class="project-info">
+                <span class="project-type">GIS & Health Logistics</span>
+                <h3 class="project-title" data-i18n="proj_hospitals_title">تحليل نطاق تغطية المستشفيات - كفر الشيخ</h3>
+                <p class="project-summary" data-i18n="proj_hospitals_summary">نمذجة النطاق الخدمي وحساب النطاقات العازلة للمستشفيات والعيادات بمركز مطوبس.</p>
+                
+                <div class="flip-hint">
+                  <i class="fa-solid fa-rotate"></i>
+                  <span data-i18n="flip_hint_front">مرر الماوس للقلب أو اضغط</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card Back Face -->
+            <div class="card-face card-back">
+              <div class="card-back-grid"></div>
+              <div class="card-back-content">
+                <h3 class="project-title" data-i18n="proj_hospitals_title">تحليل نطاق تغطية المستشفيات - كفر الشيخ</h3>
+                <p class="project-details" data-i18n="proj_hospitals_detail">تطبيق تحليلات النطاق العازل والشبكات الجغرافية لحساب زمن الوصول والمسافات الفاصلة لخدمة التخطيط الصحي المحلي باستخدام ArcGIS Pro.</p>
+                
+                <h4 style="margin-bottom: 0.8rem; font-size: 0.95rem; color: var(--accent-color);" data-i18n="flip_back_details">أهم محتويات المشروع:</h4>
+                <ul class="project-bullets">
+                  <li data-i18n="proj_hospitals_bullet_1">حساب نطاقات التغطية على مسافة 5 كم، 10 كم، و 15 كم.</li>
+                  <li data-i18n="proj_hospitals_bullet_2">تحديد المناطق والمراكز الريفية المحرومة من الخدمة الصحية.</li>
+                  <li data-i18n="proj_hospitals_bullet_3">دعم اتخاذ القرار لاختيار مواقع العيادات الجديدة.</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary" id="explore-hospitals" data-i18n="proj_hospitals_btn">تصفح الخريطة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2: Port Said Administrative Bounds -->
+        <div class="project-card-wrapper">
+          <div class="project-card-3d">
+            <!-- Card Front Face -->
+            <div class="card-face card-front">
+              <div class="project-img-wrapper">
+                <img src="مشاريع/1782344579011.jpg" alt="Port Said Administrative Layout">
+                <span class="project-badge" data-i18n="proj_portsaid_badge">خرائط تفصيلية</span>
+              </div>
+              <div class="project-info">
+                <span class="project-type">Cartography & Boundaries</span>
+                <h3 class="project-title" data-i18n="proj_portsaid_title">خريطة التقسيم الإداري - محافظة بورسعيد</h3>
+                <p class="project-summary" data-i18n="proj_portsaid_summary">نمذجة كارتوجرافية متكاملة للحدود المحلية والأقسام الإدارية لمحافظة بورسعيد.</p>
+                
+                <div class="flip-hint">
+                  <i class="fa-solid fa-rotate"></i>
+                  <span data-i18n="flip_hint_front">مرر الماوس للقلب أو اضغط</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card Back Face -->
+            <div class="card-face card-back">
+              <div class="card-back-grid"></div>
+              <div class="card-back-content">
+                <h3 class="project-title" data-i18n="proj_portsaid_title">خريطة التقسيم الإداري - محافظة بورسعيد</h3>
+                <p class="project-details" data-i18n="proj_portsaid_detail">إنتاج خريطة متجهة دقيقة تمثل أقسام المحافظة، والحدود الإدارية للأحياء، والتقسيمات التنظيمية باستخدام تحويلات إحداثية ومرجعيات مساقط الخرائط.</p>
+                
+                <h4 style="margin-bottom: 0.8rem; font-size: 0.95rem; color: var(--accent-color);" data-i18n="flip_back_details">أهم محتويات المشروع:</h4>
+                <ul class="project-bullets">
+                  <li data-i18n="proj_portsaid_bullet_1">تحديد حدود الأقسام الإدارية والبلدية بدقة.</li>
+                  <li data-i18n="proj_portsaid_bullet_2">المطابقة الإحداثية على مسقط UTM والتحقق الجغرافي.</li>
+                  <li data-i18n="proj_portsaid_bullet_3">إعداد مخرج خرائطي رسمي متكامل موجه للتخطيط.</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary" id="explore-portsaid" data-i18n="proj_portsaid_btn">تصفح الخريطة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3: Topographic Analysis -->
+        <div class="project-card-wrapper">
+          <div class="project-card-3d">
+            <!-- Card Front Face -->
+            <div class="card-face card-front">
+              <div class="project-img-wrapper">
+                <img src="مشاريع/1782345407920.jpg" alt="Topographic Grid Gharbia">
+                <span class="project-badge" data-i18n="proj_topo_badge">تحليل تضاريسي</span>
+              </div>
+              <div class="project-info">
+                <span class="project-type">GIS & Surface Modeling</span>
+                <h3 class="project-title" data-i18n="proj_topo_title">التحليل الطبوغرافي ونمذجة التضاريس - الغربية</h3>
+                <p class="project-summary" data-i18n="proj_topo_summary">دراسة متقدمة لمناسيب الأرض، درجات الميول، وخطوط الكنتور بمراكز محافظة الغربية.</p>
+                
+                <div class="flip-hint">
+                  <i class="fa-solid fa-rotate"></i>
+                  <span data-i18n="flip_hint_front">مرر الماوس للقلب أو اضغط</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card Back Face -->
+            <div class="card-face card-back">
+              <div class="card-back-grid"></div>
+              <div class="card-back-content">
+                <h3 class="project-title" data-i18n="proj_topo_title">التحليل الطبوغرافي ونمذجة التضاريس - الغربية</h3>
+                <p class="project-details" data-i18n="proj_topo_detail">إنتاج 9 خرائط تضاريسية متطورة (الميول، الاتجاهات، نماذج الاستكمال المكاني المتنوعة) باستخدام أدوات Spatial Analyst في ArcGIS Pro.</p>
+                
+                <h4 style="margin-bottom: 0.8rem; font-size: 0.95rem; color: var(--accent-color);" data-i18n="flip_back_details">أهم محتويات المشروع:</h4>
+                <ul class="project-bullets">
+                  <li data-i18n="proj_topo_bullet_1">مقارنة طرق الاستكمال المكاني (IDW, Spline, Kriging).</li>
+                  <li data-i18n="proj_topo_bullet_2">استخلاص دقيق لخطوط الكنتور ودرجات انحدار السطح.</li>
+                  <li data-i18n="proj_topo_bullet_3">تحليل كفاءة خوارزميات النمذجة السطحية المختلفة.</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary" id="explore-topo" data-i18n="proj_topo_btn">تصفح الخرائط</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project Card 4: Novelist Publishing -->
+        <div class="project-card-wrapper">
+          <div class="project-card-3d">
+            <!-- Card Front Face -->
+            <div class="card-face card-front">
+              <div class="project-img-wrapper">
+                <img src="مشاريع/1782344499724.jpg" alt="Saad Mostafa Saad Novel Announcement">
+                <span class="project-badge" data-i18n="proj2_badge">أدبي وروائي</span>
+              </div>
+              <div class="project-info">
+                <span class="project-type">Fiction Novelist</span>
+                <h3 class="project-title" data-i18n="proj2_title">العمل الروائي المنشور - دار الأسمى للنشر</h3>
+                <p class="project-summary" data-i18n="proj2_summary">التعاقد الرسمي لعام 2027 مع دار الأسمى للنشر والتوزيع لعرض الرواية في معرض القاهرة الدولي للكتاب.</p>
+                
+                <div class="flip-hint">
+                  <i class="fa-solid fa-rotate"></i>
+                  <span data-i18n="flip_hint_front">مرر الماوس للقلب أو اضغط</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card Back Face -->
+            <div class="card-face card-back">
+              <div class="card-back-grid"></div>
+              <div class="card-back-content">
+                <h3 class="project-title" data-i18n="proj2_title">العمل الروائي المنشور - دار الأسمى للنشر</h3>
+                <p class="project-details" data-i18n="proj2_detail">خطوة أدبية هامة تمثلت في التعاقد مع دار الأسمى لطرح العمل الروائي الأول للجمهور بمعرض القاهرة الدولي للكتاب 2027.</p>
+                
+                <h4 style="margin-bottom: 0.8rem; font-size: 0.95rem; color: var(--accent-color);" data-i18n="flip_back_details">أهم محتويات المشروع:</h4>
+                <ul class="project-bullets">
+                  <li data-i18n="proj_bullet_contract">التعاقد الرسمي للنشر والتوزيع لعام 2027.</li>
+                  <li data-i18n="proj_bullet_theme">طرح فلسفي واجتماعي يناقش الأبعاد النفسية للاختيارات البشرية.</li>
+                  <li data-i18n="proj_bullet_narrative">أسلوب سردي يمزج بين التعبير البصري المتأثر بالخرائط وعمق الكلمة.</li>
+                </ul>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary" id="view-novel" data-i18n="proj_btn_docs">عرض العقد والإعلان</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <footer id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid reveal">
+        
+        <div class="contact-brand-col">
+          <h3 class="serif-text" style="color: var(--accent-color); font-style: italic;" data-i18n="footer_tag">حينما تلتقي الدقة بالخيال 🌗</h3>
+          <p data-i18n="contact_desc">سواء كنت بحاجة إلى رفع مساحي دقيق، تحليل جغرافي مكاني متقدم (GIS)، أو كنت ترغب في نقاش حول الأدب والروايات، باب التواصل مفتوح دائماً.</p>
+        </div>
+        
+        <div class="contact-links-col">
+          <h4 data-i18n="contact_info_title">روابط الاتصال السريع</h4>
+          <ul class="contact-list">
+            <li>
+              <a href="https://wa.me/201557668062" class="contact-item" id="whatsapp-footer" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span data-i18n="contact_whatsapp">إرسال رسالة واتساب</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:saadmostafa.gis@gmail.com" class="contact-item">
+                <i class="fa-regular fa-envelope"></i>
+                <span data-i18n="contact_email">إرسال بريد إلكتروني</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/saadmostafa" class="contact-item" target="_blank">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span data-i18n="contact_linkedin">حساب لينكد إن</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p data-i18n="copyright">جميع الحقوق محفوظة © 2026 م/ سعد مصطفى سعد.</p>
+        <div>
+          <span style="font-family: var(--font-mono); font-size: 0.8rem; opacity: 0.7;">31.3000° N, 30.7833° E</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Gallery Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Gallery">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
